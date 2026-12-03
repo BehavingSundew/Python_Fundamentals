@@ -1,6 +1,6 @@
 # Python Fundamentals Practice
 
-A collection of small, focused Python scripts written to build fluency with core language concepts—control flow, loops, functions, string manipulation, input validation, and basic math algorithms.
+A collection of small, focused Python scripts written to build fluency with core language concepts -- control flow, loops, functions, string manipulation, input validation, and basic math algorithms.
 
 ## Scripts Overview
 
